@@ -44,7 +44,7 @@ The Vercel project woosper-gcc deploys from this repository. Every push to main 
 | [Home](index.html) | GCC overview, operating experience, offerings, delivery models, the OpsSuite and TechSuite frameworks and leadership |
 | [EQIP](frameworks.html) | EQIP, Woosper’s managed QA suite: how it captures, connects and validates business and software knowledge, with its 11 capabilities, use cases, a worked change example, field results and demo inquiry |
 | [OpsSuite](opssuite.html) | The six OpsSuite products, PeopleHub, ProjectPulse, Portfolio360, FinCore, AssistHub and AssetTrack, with their features, sample screens, shared platform, a new-joiner example and demo inquiry |
-| [Compliance Suite](compliance-suite.html) | Managed company compliance: the challenge, the six areas covered, the review-to-filing process with client approval, a sample compliance calendar, why Woosper, FAQ and inquiry |
+| [Compliance Suite](compliance-suite.html) | Compliance handled during company setup: the challenge, the four areas covered (registrations, regulatory requirements, documentation and statutory filings), the plan-to-handover process with client approval, a sample setup checklist, why Woosper, FAQ and inquiry |
 | [PRISM AI](prism.html) | MoogleLabs’ AI governance platform: the visibility problem, observe–evaluate–govern platform, nine capabilities, governed agent flow, value, enterprise readiness and demo inquiry |
 | [Offerings](offerings.html) | Setup, hiring, engineering, quality, scaling and governance, with a directory linking to every offering page |
 | [MMB Intelligence](mmb-intelligence.html) | Make My Brand Labs' AI-powered brand analysis and how a GCC marketing team can use the recommendations |
