@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="500" viewBox="0 0 700 500" fill="none" stroke="#aab6ef" stroke-width="1.1" opacity=".56">
+ <g transform="translate(186 268) rotate(-27)">
+  <circle r="351"/>
+  <ellipse rx="55" ry="351"/>
+  <ellipse rx="108" ry="351"/>
+  <ellipse rx="159" ry="351"/>
+  <ellipse rx="206" ry="351"/>
+  <ellipse rx="248" ry="351"/>
+  <ellipse rx="284" ry="351"/>
+  <ellipse rx="312" ry="351"/>
+  <ellipse rx="332" ry="351"/>
+  <ellipse rx="345" ry="351"/>
+  <ellipse cy="0" rx="351" ry="60"/>
+  <ellipse cy="55" rx="347" ry="59"/>
+  <ellipse cy="-55" rx="347" ry="59"/>
+  <ellipse cy="108" rx="334" ry="57"/>
+  <ellipse cy="-108" rx="334" ry="57"/>
+  <ellipse cy="159" rx="313" ry="53"/>
+  <ellipse cy="-159" rx="313" ry="53"/>
+  <ellipse cy="206" rx="284" ry="48"/>
+  <ellipse cy="-206" rx="284" ry="48"/>
+  <ellipse cy="248" rx="248" ry="42"/>
+  <ellipse cy="-248" rx="248" ry="42"/>
+  <ellipse cy="284" rx="206" ry="35"/>
+  <ellipse cy="-284" rx="206" ry="35"/>
+  <ellipse cy="312" rx="161" ry="27"/>
+  <ellipse cy="-312" rx="161" ry="27"/>
+  <ellipse cy="332" rx="114" ry="19"/>
+  <ellipse cy="-332" rx="114" ry="19"/>
+  <ellipse cy="345" rx="65" ry="11"/>
+  <ellipse cy="-345" rx="65" ry="11"/>
+ </g>
+</svg>

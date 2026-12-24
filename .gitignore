@@ -1,0 +1,11 @@
+# Packaged copy of the site, rebuilt from these files when needed
+Woosper-GCC.zip
+
+# Local tool and deployment settings
+.claude/
+.vercel/
+
+# Operating system files
+Thumbs.db
+desktop.ini
+.DS_Store

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="168" height="168" viewBox="0 0 168 168" role="img" aria-labelledby="title">
+  <title id="title">ISO standards</title>
+  <defs>
+    <path id="top" d="M16 84a68 68 0 0 1 136 0"/>
+    <path id="bottom" d="M10 84a74 74 0 0 0 148 0"/>
+  </defs>
+  <circle cx="84" cy="84" r="84" fill="white"/>
+  <circle cx="84" cy="84" r="81" fill="#083778"/>
+  <circle cx="84" cy="84" r="60" fill="white" stroke="#b3ddff" stroke-width="2"/>
+  <g fill="#fff" font-family="Arial,sans-serif" font-weight="bold" text-anchor="middle">
+    <text font-size="12.5" letter-spacing="3"><textPath href="#top" startOffset="50%">INTERNATIONAL</textPath></text>
+    <text font-size="13" letter-spacing="3"><textPath href="#bottom" startOffset="50%">STANDARDS</textPath></text>
+    <circle cx="14" cy="84" r="3"/><circle cx="154" cy="84" r="3"/>
+  </g>
+  <g fill="none" stroke-linejoin="round" stroke-width="5">
+    <path d="m58 48 26-12 26 12-26 12z" fill="#1c77bf" stroke="#1c77bf"/>
+    <path d="m57 114 27 12 27-12m-54 10 27 12 27-12" stroke="#1c77bf"/>
+  </g>
+  <g fill="#083778">
+    <path d="M36 66h11v40H36zM83 70c-4-3-9-5-15-5-9 0-15 5-15 13 0 7 5 10.3 13.7 12.4 5 1.3 7 2 7 4.4 0 1.8-2 2.9-5 2.9-5 0-9-1.9-13-5l-5.6 7.4c5 4 11 6.5 18.3 6.5 10 0 16-5 16-13 0-7.6-5.7-10.5-13.8-12.5-5.2-1.3-7.3-2.1-7.3-4.2 0-1.8 1.7-2.9 4.7-2.9 3.7 0 7.3 1.5 10.6 3.6z"/>
+    <path fill-rule="evenodd" d="M109 65a21 21 0 1 0 .01 0M109 75a10 11 0 1 0 .01 0"/>
+  </g>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="168" height="168" viewBox="0 0 168 168" role="img" aria-labelledby="title">
+  <title id="title">SOC 2 — System and Organization Controls</title>
+  <defs>
+    <path id="top" d="M16 84a68 68 0 0 1 136 0"/>
+    <path id="bottom" d="M10 84a74 74 0 0 0 148 0"/>
+  </defs>
+  <circle cx="84" cy="84" r="84" fill="white"/>
+  <circle cx="84" cy="84" r="81" fill="#083778"/>
+  <circle cx="84" cy="84" r="60" fill="#094ea1" stroke="white" stroke-width="1.5"/>
+  <g fill="white" text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold">
+    <text font-size="11.5" letter-spacing="1.4"><textPath href="#top" startOffset="50%">SYSTEM AND ORGANIZATION</textPath></text>
+    <text font-size="13" letter-spacing="3"><textPath href="#bottom" startOffset="50%">CONTROLS</textPath></text>
+  </g>
+  <path fill="none" stroke="#80d4ff" stroke-width="5" d="M51 63V51l33-12 33 12v12m-6 42c-7 12-15 19-27 25-12-6-20-13-27-25"/>
+  <g fill="white">
+    <g transform="translate(1 0) scale(.94 1)">
+    <path d="M57 70c-4-2.5-8-3.5-13-3.5-7 0-12 4-12 10.4 0 5.8 4 8.6 11 10.3 4 1 6 1.7 6 3.6 0 1.6-1.7 2.4-4.3 2.4-3.5 0-7.1-1.5-10.4-4l-4.6 6c4 3.4 9 5.3 14.8 5.3 8 0 13.1-4.1 13.1-10.7 0-6-4.7-8.5-11.1-10.1-4.4-1.1-6-1.7-6-3.4 0-1.5 1.4-2.3 3.9-2.3 3 0 6 1.2 8.6 2.8z"/>
+    <path fill-rule="evenodd" d="M75 66.5a16.2 17 0 1 0 .01 0M75 74a7.6 9.5 0 1 0 .01 0"/>
+    <path d="M120 73c-3-4.1-7-6.5-13-6.5-9.3 0-16 7.4-16 17s6.7 17 16 17c6 0 10.5-2.7 13.5-7l-6.5-4.9c-1.8 2.6-4 4-7 4-4.4 0-7.3-3.8-7.3-9.1s3-9.1 7.3-9.1c3 0 5.2 1.5 7 3.7z"/>
+    <path d="M128 77l-5-5c3-3.8 6.5-5.5 11.3-5.5 6.4 0 10.3 4.3 10.3 10 0 4.5-2.2 7.6-6.9 12l-4.2 3.9H145v7.2h-22V93l10-10.4c2.4-2.6 3.6-4.1 3.6-6 0-1.8-1.3-3-3-3-2 0-3.8 1.2-5.6 3.4z" transform="translate(3)"/>
+    </g>
+    <circle cx="18" cy="103" r="3"/><circle cx="150" cy="103" r="3"/>
+  </g>
+</svg>

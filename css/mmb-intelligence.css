@@ -1,0 +1,75 @@
+.mmb-hero {
+  padding-block: clamp(16px, 2.2vw, 34px) clamp(42px, 6.5vw, 98px);
+  background: radial-gradient(ellipse at 88% 40%, #e5eafc 0%, transparent 62%), #f6f7fb;
+}
+
+.mmb-hero-layout {
+  display: grid;
+  align-items: center;
+  gap: clamp(32px, 4vw, 60px);
+  padding-top: clamp(20px, 2.5vw, 36px);
+}
+
+.mmb-hero-layout > * { min-width: 0; }
+.mmb-wordmark { width: 172px; height: auto; margin-bottom: 24px; }
+.mmb-hero h1 { font-size: clamp(2.55rem, 4.25vw, 4.7rem); color: var(--navy); }
+.mmb-statement {
+  margin-top: 14px;
+  color: var(--ink);
+  font: 720 clamp(1.2rem, 1.8vw, 1.6rem)/1.35 var(--heading);
+  letter-spacing: -.025em;
+}
+.mmb-intro { max-width: 49ch; }
+.mmb-hero .actions { margin-top: 26px; }
+
+.mmb-dashboard {
+  padding: clamp(12px, 2vw, 26px);
+  background: linear-gradient(145deg, #3a4c7e, var(--night));
+  border: 1px solid #495785;
+  border-radius: 16px;
+  box-shadow: 0 24px 45px -26px #20294e8f;
+}
+.mmb-dashboard img { width: 100%; height: auto; border-radius: 8px; background: white; }
+.mmb-dashboard figcaption {
+  margin-top: 12px;
+  color: #e5e9f8;
+  font-size: .8rem;
+  line-height: 1.4;
+}
+
+.mmb-section-intro { max-width: 770px; }
+.mmb-section-intro p { margin-top: 14px; }
+.mmb-pillars { display: grid; gap: 18px; margin-top: 34px; }
+.mmb-pillar {
+  padding: clamp(20px, 2.5vw, 34px);
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--navy);
+  border-radius: var(--radius);
+  background: #fafbfe;
+}
+.mmb-pillar:nth-child(2) { border-top-color: var(--coral); }
+.mmb-pillar:nth-child(3) { border-top-color: #7484b9; }
+.mmb-pillar dl { margin-top: 14px; }
+.mmb-pillar dl > div { padding-top: 14px; }
+.mmb-pillar dl > div + div { margin-top: 14px; border-top: 1px solid var(--line); }
+.mmb-pillar dt { color: var(--ink); font-weight: 650; }
+.mmb-pillar dd { margin-top: 4px; font-size: .9375rem; line-height: 1.55; }
+
+.mmb-workflow { display: grid; align-items: start; gap: clamp(32px, 6vw, 86px); }
+.mmb-steps { list-style: decimal outside; padding-inline-start: 26px; margin-top: 22px; }
+.mmb-steps li { padding: 12px 0 12px 6px; }
+.mmb-steps li::marker { color: var(--rust); font-weight: 700; }
+.mmb-steps h3 { font-size: 1.2rem; }
+.mmb-steps p { margin-top: 6px; }
+.mmb-example {
+  padding: clamp(24px, 3.6vw, 50px);
+  border-radius: var(--radius);
+  background: linear-gradient(140deg, #344474, var(--night));
+}
+.mmb-example h3 { max-width: 29ch; font-size: clamp(1.5rem, 2.3vw, 2.2rem); }
+
+@media (min-width: 820px) {
+  .mmb-hero-layout { grid-template-columns: minmax(0, 1fr) minmax(0, 1.22fr); }
+  .mmb-pillars { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .mmb-workflow { grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); }
+}

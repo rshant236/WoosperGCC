@@ -1,0 +1,39 @@
+@font-face {
+  font-family: Manrope;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url('../assets/fonts/manrope.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: Inter;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url('../assets/fonts/inter.woff2') format('woff2');
+}
+
+:root {
+  --navy: #2d3560;
+  --coral: #fd6c5c;
+  --button-fill: #cf453a;
+  --button-fill-hover: #b33226;
+  --gray: #adaeae;
+  --ink: #1d2547;
+  --night: #20294e;
+  --text: #505970;
+  --paper: #fff;
+  --soft: #f5f7fa;
+  --line: #dce0e9;
+  --coral-text: #e75041;
+  --accent-ink: #141932;
+  --rust: #b33226;
+  --heading: Manrope, "Segoe UI", sans-serif;
+  --body: Inter, Arial, sans-serif;
+  --max: 1360px;
+  --gutter: 6%;
+  --gap: clamp(32px, 5.6vw, 88px);
+  --section: clamp(64px, 7.2vw, 116px);
+  --header: 72px;
+  --radius: 12px;
+  --ease: 180ms ease-out;
+}
