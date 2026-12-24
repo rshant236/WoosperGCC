@@ -5,6 +5,9 @@ Woosper-GCC.zip
 .claude/
 .vercel/
 
+# Environment files, which can hold tokens
+.env*
+
 # Operating system files
 Thumbs.db
 desktop.ini

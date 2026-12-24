@@ -34,7 +34,7 @@ Page-specific stylesheets load after responsive.css. There is no build step: edi
 
 ## Deployment
 
-The site is plain static files, so any static host works. On Vercel, use the Other framework preset with no build command and the repository root as the output directory. [.vercelignore](.vercelignore) keeps the Markdown notes off the website. The packaged `Woosper-GCC.zip` is not stored in the repository.
+The Vercel project woosper-gcc deploys from this repository. Every push to main updates the live site, and pushes to other branches get their own preview link. The site is plain static files, so any static host works. On Vercel, use the Other framework preset with no build command and the repository root as the output directory. [.vercelignore](.vercelignore) keeps the Markdown notes off the website. The packaged `Woosper-GCC.zip` is not stored in the repository.
 
 ## Pages
 
