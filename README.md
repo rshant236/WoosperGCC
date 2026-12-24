@@ -8,13 +8,14 @@ The site is live at [woosper-gcc.vercel.app](https://woosper-gcc.vercel.app).
 
 ```text
 WoosperGCC/
-├── *.html                        33 standalone pages, listed under Pages below
+├── *.html                        34 standalone pages, listed under Pages below
 ├── css/
 │   ├── variables.css             Theme colors, font declarations and shared measurements
 │   ├── style.css                 Shared components
 │   ├── responsive.css            Breakpoints
 │   ├── techsuite.css             Hero and section links for EQIP, PRISM AI and OpsSuite
 │   ├── opssuite.css              OpsSuite page
+│   ├── compliance.css            Compliance Suite page
 │   └── mmb-intelligence.css      MMB Intelligence page
 ├── js/
 │   └── main.js                   Menus, current page, mobile navigation, slides and contact form
@@ -34,15 +35,16 @@ Page-specific stylesheets load after responsive.css. There is no build step: edi
 
 ## Deployment
 
-The Vercel project woosper-gcc deploys from this repository. Every push to main updates the live site, and pushes to other branches get their own preview link. The site is plain static files, so any static host works. On Vercel, use the Other framework preset with no build command and the repository root as the output directory. [.vercelignore](.vercelignore) keeps the Markdown notes off the website. The packaged `Woosper-GCC.zip` is not stored in the repository.
+The Vercel project woosper-gcc deploys from this repository. Every push to main updates the live site, and pushes to other branches get their own preview link. The site is plain static files, so any static host works. On Vercel, use the Other framework preset with no build command and the repository root as the output directory. [.vercelignore](.vercelignore) keeps the Markdown notes off the website, and [vercel.json](vercel.json) redirects the old boot.html address to booot.html. The packaged `Woosper-GCC.zip` is not stored in the repository.
 
 ## Pages
 
 | Page | Purpose |
 | --- | --- |
 | [Home](index.html) | GCC overview, operating experience, offerings, delivery models, the OpsSuite and TechSuite frameworks and leadership |
-| [EQIP](frameworks.html) | How EQIP captures, connects and validates business and software knowledge, with its 11 capabilities, use cases, a worked change example, field results and demo inquiry |
+| [EQIP](frameworks.html) | EQIP, Woosper’s managed QA suite: how it captures, connects and validates business and software knowledge, with its 11 capabilities, use cases, a worked change example, field results and demo inquiry |
 | [OpsSuite](opssuite.html) | The six OpsSuite products, PeopleHub, ProjectPulse, Portfolio360, FinCore, AssistHub and AssetTrack, with their features, sample screens, shared platform, a new-joiner example and demo inquiry |
+| [Compliance Suite](compliance-suite.html) | Managed company compliance: the challenge, the six areas covered, the review-to-filing process with client approval, a sample compliance calendar, why Woosper, FAQ and inquiry |
 | [PRISM AI](prism.html) | MoogleLabs’ AI governance platform: the visibility problem, observe–evaluate–govern platform, nine capabilities, governed agent flow, value, enterprise readiness and demo inquiry |
 | [Offerings](offerings.html) | Setup, hiring, engineering, quality, scaling and governance, with a directory linking to every offering page |
 | [MMB Intelligence](mmb-intelligence.html) | Make My Brand Labs' AI-powered brand analysis and how a GCC marketing team can use the recommendations |
@@ -69,23 +71,23 @@ Each item in the Offerings menu has its own page. Each page has the same section
 
 ### Engagement model pages
 
-The Engagement Models dropdown links to [BOT](bot.html), [BOTT](bott.html), [Dedicated Managed Pod](dedicated-managed-pod.html), [QA-first Land & Expand](qa-first-land-and-expand.html) and [BOOT](boot.html). The main Engagement Models link opens the comparison page.
+The Engagement Models dropdown links to [BOT](bot.html), [BOTT](bott.html), [Dedicated Managed Pod](dedicated-managed-pod.html), [QA-first Land & Expand](qa-first-land-and-expand.html) and [BOOOT](booot.html). The main Engagement Models link opens the comparison page.
 
 ### Framework pages
 
-The Frameworks dropdown links to [OpsSuite](opssuite.html) and, under a TechSuite heading, to [EQIP](frameworks.html) and [Prism](prism.html). The Frameworks label opens the dropdown rather than a page. The EQIP page is saved as frameworks.html. The dropdown needs JavaScript, so the footer also links to EQIP.
+The Frameworks dropdown links to [OpsSuite](opssuite.html), [Compliance Suite](compliance-suite.html) and, under a TechSuite heading, to [EQIP](frameworks.html) and [Prism](prism.html). The Frameworks label opens the dropdown rather than a page. The EQIP page is saved as frameworks.html. The dropdown needs JavaScript, so the footer also links to EQIP. Below its tagline, the footer links to the [Seasia Group of Companies](https://www.groupseasia.com/).
 
 On the home page, the Woosper frameworks section shows two panels. OpsSuite lists PeopleHub, ProjectPulse, Portfolio360, FinCore, AssistHub and AssetTrack, and each tile opens that product’s section on opssuite.html. TechSuite links to EQIP and PRISM AI. The OpsSuite marks are inline SVG in index.html, and their colors are set in style.css. The section’s Explore Frameworks button opens frameworks.html. The OpsSuite page links [techsuite.css](css/techsuite.css) for its hero and section links, then [opssuite.css](css/opssuite.css) for its own parts. Each product’s screen is HTML with invented sample data and is labeled as illustrative.
 
 The EQIP and PRISM AI pages share [techsuite.css](css/techsuite.css), linked after responsive.css. Below each hero, a sticky row of section links stays under the header. [main.js](js/main.js) underlines the section in view and scrolls the row on narrow screens so the current link stays visible. The PRISM AI logo is inline SVG in prism.html. Both hero diagrams and the PRISM AI trace view are drawn in HTML and SVG, so they need no image files.
 
-All 33 pages are standalone HTML. Navigation and footer markup are present in each file so they work when opened directly. Apply changes to these shared areas across every HTML file. The Frameworks, Offerings and Engagement Models submenus are defined in [main.js](js/main.js), which also highlights the current page and handles mobile navigation, manual slides, form validation and draft preparation. The theme, font declarations and shared measurements live in [variables.css](css/variables.css). See [style.css](css/style.css) for components and [responsive.css](css/responsive.css) for breakpoints. The accordions use native HTML details and summary elements.
+All 34 pages are standalone HTML. Navigation and footer markup are present in each file so they work when opened directly. Apply changes to these shared areas across every HTML file. The Frameworks, Offerings and Engagement Models submenus are defined in [main.js](js/main.js), which also highlights the current page and handles mobile navigation, manual slides, form validation and draft preparation. The theme, font declarations and shared measurements live in [variables.css](css/variables.css). See [style.css](css/style.css) for components and [responsive.css](css/responsive.css) for breakpoints. The accordions use native HTML details and summary elements.
 
 ## Contact form
 
 By default, **Prepare Email** validates the entries and creates a local draft. **Open Email App** hands the draft to the visitor’s email client. They review it and choose whether to send. **Copy Draft** also works with webmail and provides a fallback for long messages. No delivery is reported in draft mode. The page does not store form data in web storage or transmit it to a server. Clients may impose their own limits on mailto links.
 
-The `interest` query parameter accepts `strategy`, `establishment`, `offerings`, `models`, `opssuite`, `demo`, `prism` or `general`. For example, [contact.html?interest=demo](contact.html?interest=demo) selects the EQIP demo and [contact.html?interest=prism](contact.html?interest=prism) selects the PRISM AI demo.
+The `interest` query parameter accepts `strategy`, `establishment`, `offerings`, `models`, `opssuite`, `compliance`, `demo`, `prism` or `general`. For example, [contact.html?interest=demo](contact.html?interest=demo) selects the EQIP demo and [contact.html?interest=prism](contact.html?interest=prism) selects the PRISM AI demo.
 
 ### Connect an inquiry endpoint
 

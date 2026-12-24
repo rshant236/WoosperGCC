@@ -1,0 +1,5 @@
+{
+  "redirects": [
+    { "source": "/boot.html", "destination": "/booot.html", "permanent": true }
+  ]
+}

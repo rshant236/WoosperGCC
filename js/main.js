@@ -13,11 +13,14 @@ frameworksMenu.innerHTML = `
     <li>
       <a href="opssuite.html"><strong>OpsSuite</strong><span>Business operations</span></a>
     </li>
+    <li>
+      <a href="compliance-suite.html"><strong>Compliance Suite</strong><span>Managed compliance</span></a>
+    </li>
     <li class="frameworks-group">
       <span class="frameworks-heading" id="techsuite-heading">TechSuite</span>
       <ul aria-labelledby="techsuite-heading">
         <li>
-          <a href="frameworks.html"><strong>EQIP</strong><span>Software intelligence</span></a>
+          <a href="frameworks.html"><strong>EQIP</strong><span>Managed QA suite</span></a>
         </li>
         <li>
           <a href="prism.html"><strong>Prism</strong><span>AI governance</span></a>
@@ -94,7 +97,7 @@ modelsMenu.innerHTML = `
       <a href="qa-first-land-and-expand.html"><strong>QA-first Land &amp; Expand</strong><span>Test automation pilot</span></a>
     </li>
     <li>
-      <a href="boot.html"><strong>BOOT</strong><span>Build–Own–Operate–Transfer</span></a>
+      <a href="booot.html"><strong>BOOOT</strong><span>Build–Own–Operate–Optimize–Transfer</span></a>
     </li>
   </ul>`;
 

@@ -340,6 +340,9 @@ footer { font-size: .9375rem; }
 .foot-main, .foot-main nav, .foot-contact, .legal { display: flex; flex-direction: column; align-items: flex-start; }
 .foot-main { padding: 52px 0; gap: 32px; }
 .foot-main p { max-width: 340px; margin-top: 12px; }
+.foot-main .foot-group { margin-top: 10px; }
+.foot-group a { color: var(--ink); font-weight: 600; white-space: nowrap; }
+.foot-group .icon { display: inline-block; width: 14px; height: 14px; margin-left: 4px; vertical-align: -1px; }
 .foot-main nav a, .foot-contact a { padding: 8px 0; }
 footer a:hover, .direct a:hover { color: var(--rust); text-decoration: underline; text-underline-offset: 4px; }
 .foot-contact strong { color: var(--ink); padding-top: 8px; }
