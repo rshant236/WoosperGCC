@@ -53,7 +53,7 @@ The Vercel project woosper-gcc deploys from this repository. Every push to main 
 
 ### Offering pages
 
-Each item in the Offerings menu has its own page. Each page has the same sections as the matching ANSR offering page, apart from ANSR’s Featured Content article listings, which are left out. The copy is original Woosper text.
+Each item in the Offerings menu has its own page. Each page has the same sections as the matching ANSR offering page, apart from ANSR’s Featured Content article listings, which are left out. The copy is original Woosper text. The menu also lists [Compliance Suite](compliance-suite.html) as its own heading above Hire and Grow Your Team. That page has its own layout and is described under [Pages](#pages).
 
 - **Category pages** (Workspace, Talent Solutions, Business Operations): hero, areas of expertise cards that link to each service, contact banner. Research & Advisory adds a Benefits section and its areas are not linked.
 - **Workspace services**: hero, a written overview, contact banner.
@@ -75,7 +75,7 @@ The Engagement Models dropdown links to [BOT](bot.html), [BOTT](bott.html), [Ded
 
 ### Framework pages
 
-The Frameworks dropdown links to [Compliance Suite](compliance-suite.html), [OpsSuite](opssuite.html) and, under a TechSuite heading, to [EQIP](frameworks.html) and [Prism](prism.html). The Frameworks label opens the dropdown rather than a page. The EQIP page is saved as frameworks.html. The dropdown needs JavaScript, so the footer also links to EQIP. Below its tagline, the footer links to the [Seasia Group of Companies](https://www.groupseasia.com/).
+The Frameworks dropdown links to [OpsSuite](opssuite.html) and, under a TechSuite heading, to [EQIP](frameworks.html) and [Prism](prism.html). The Frameworks label opens the dropdown rather than a page. The EQIP page is saved as frameworks.html. The dropdown needs JavaScript, so the footer also links to EQIP. Below its tagline, the footer links to the [Seasia Group of Companies](https://www.groupseasia.com/).
 
 On the home page, the Woosper frameworks section shows two panels. OpsSuite lists PeopleHub, ProjectPulse, Portfolio360, FinCore, AssistHub and AssetTrack, and each tile opens that product’s section on opssuite.html. TechSuite links to EQIP and PRISM AI. The OpsSuite marks are inline SVG in index.html, and their colors are set in style.css. The section’s Explore Frameworks button opens frameworks.html. The OpsSuite page links [techsuite.css](css/techsuite.css) for its hero and section links, then [opssuite.css](css/opssuite.css) for its own parts. Each product’s screen is HTML with invented sample data and is labeled as illustrative.
 

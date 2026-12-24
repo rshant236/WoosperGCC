@@ -82,9 +82,19 @@
   .offerings-columns {
     padding: clamp(20px, 2vw, 28px); gap: 22px clamp(22px, 2.5vw, 36px);
     grid-template-columns: 1.1fr 1fr 1.1fr;
+    /* Each column starts on the same line. The flexible last row takes the taller columns' extra
+       height, so Build a Marketing Team stays close below Manage HR and Finance. */
+    grid-template-areas:
+      "plan plan plan"
+      "team office operations"
+      "team office marketing";
+    grid-template-rows: auto auto 1fr;
   }
-  .offerings-feature { grid-column: 1 / -1; }
-  .offerings-list { grid-row: span 2; }
+  .offerings-feature { grid-area: plan; }
+  .offerings-team { grid-area: team; }
+  .offerings-office { grid-area: office; }
+  .offerings-operations { grid-area: operations; }
+  .offerings-marketing { grid-area: marketing; }
   .offerings-columns > li > :is(a, .offerings-heading) { font-size: clamp(1.075rem, 1.5vw, 1.25rem); }
   .offerings-columns ul a { padding-block: 5px; font-size: .875rem; }
   .offerings-marketing { align-self: start; }
@@ -164,8 +174,14 @@
   .offering-overview { grid-column: auto; grid-template-columns: minmax(0, 1fr); align-items: start; }
 }
 @media (min-width: 1060px) {
-  .offerings-columns { grid-template-columns: 1.04fr 1.05fr .92fr 1.08fr; }
-  .offerings-feature { grid-column: 1; grid-row: span 2; padding: 26px 22px 80px; }
+  .offerings-columns {
+    grid-template-columns: 1.04fr 1.05fr .92fr 1.08fr;
+    grid-template-areas:
+      "plan team office operations"
+      "plan team office marketing";
+    grid-template-rows: auto 1fr;
+  }
+  .offerings-feature { padding: 26px 22px 80px; }
   .offerings-feature::before {
     background-size: auto 110%; background-position: left bottom;
     mask-image: linear-gradient(0deg, black, transparent 66%);
@@ -173,7 +189,7 @@
   .offerings-columns > .offerings-feature > a { max-width: 10ch; font-size: 1.625rem; line-height: 1.18; }
   .offerings-feature p { margin-top: 14px; }
   .offerings-feature .icon { inset: auto auto 22px 22px; width: 40px; height: 40px; }
-  .offerings-columns > li:not(.offerings-feature, .offerings-marketing) { padding-top: 6px; }
+  .offerings-columns > li:not(.offerings-feature) { padding-top: 6px; }
 }
 /* The framework board sits beside the copy once both have room. */
 @media (min-width: 1200px) {

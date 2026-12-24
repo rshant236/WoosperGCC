@@ -11,9 +11,6 @@ const modelsMenu = menu.querySelector('#engagement-menu');
 frameworksMenu.innerHTML = `
   <ul class="engagement-options frameworks-options">
     <li>
-      <a href="compliance-suite.html"><strong>Compliance Suite</strong><span>Compliance at setup</span></a>
-    </li>
-    <li>
       <a href="opssuite.html"><strong>OpsSuite</strong><span>Business operations</span></a>
     </li>
     <li class="frameworks-group">
@@ -38,7 +35,9 @@ offeringsMenu.innerHTML = `
       </a>
       <p>Shortlist cities, benchmark costs and decide which work your center should own.</p>
     </li>
-    <li class="offerings-list">
+    <li class="offerings-list offerings-team">
+      <a href="compliance-suite.html">Compliance Suite</a>
+      <p>Handle registrations, filings and documentation as you set up your company.</p>
       <a href="talent-solutions.html">Hire and Grow Your Team</a>
       <p>Plan the roles you need, recruit for them and help your team develop.</p>
       <ul>
@@ -51,7 +50,7 @@ offeringsMenu.innerHTML = `
         <li><a href="talent-management.html">Talent Development</a></li>
       </ul>
     </li>
-    <li class="offerings-list">
+    <li class="offerings-list offerings-office">
       <a href="workspace.html">Set Up Your Office</a>
       <p>Choose a site, fit it out and keep it running as you grow.</p>
       <ul>
@@ -63,7 +62,7 @@ offeringsMenu.innerHTML = `
         <li><a href="hospitality-workspace-operations.html">Facilities Management</a></li>
       </ul>
     </li>
-    <li>
+    <li class="offerings-operations">
       <a href="business-operations.html">Manage HR and Finance</a>
       <p>Handle the day-to-day work of running your center.</p>
       <ul>
