@@ -75,7 +75,7 @@ The Engagement Models dropdown links to [BOT](bot.html), [BOTT](bott.html), [Ded
 
 ### Framework pages
 
-The Frameworks dropdown links to [OpsSuite](opssuite.html), [Compliance Suite](compliance-suite.html) and, under a TechSuite heading, to [EQIP](frameworks.html) and [Prism](prism.html). The Frameworks label opens the dropdown rather than a page. The EQIP page is saved as frameworks.html. The dropdown needs JavaScript, so the footer also links to EQIP. Below its tagline, the footer links to the [Seasia Group of Companies](https://www.groupseasia.com/).
+The Frameworks dropdown links to [Compliance Suite](compliance-suite.html), [OpsSuite](opssuite.html) and, under a TechSuite heading, to [EQIP](frameworks.html) and [Prism](prism.html). The Frameworks label opens the dropdown rather than a page. The EQIP page is saved as frameworks.html. The dropdown needs JavaScript, so the footer also links to EQIP. Below its tagline, the footer links to the [Seasia Group of Companies](https://www.groupseasia.com/).
 
 On the home page, the Woosper frameworks section shows two panels. OpsSuite lists PeopleHub, ProjectPulse, Portfolio360, FinCore, AssistHub and AssetTrack, and each tile opens that product’s section on opssuite.html. TechSuite links to EQIP and PRISM AI. The OpsSuite marks are inline SVG in index.html, and their colors are set in style.css. The section’s Explore Frameworks button opens frameworks.html. The OpsSuite page links [techsuite.css](css/techsuite.css) for its hero and section links, then [opssuite.css](css/opssuite.css) for its own parts. Each product’s screen is HTML with invented sample data and is labeled as illustrative.
 
@@ -87,7 +87,7 @@ All 34 pages are standalone HTML. Navigation and footer markup are present in ea
 
 By default, **Prepare Email** validates the entries and creates a local draft. **Open Email App** hands the draft to the visitor’s email client. They review it and choose whether to send. **Copy Draft** also works with webmail and provides a fallback for long messages. No delivery is reported in draft mode. The page does not store form data in web storage or transmit it to a server. Clients may impose their own limits on mailto links.
 
-The `interest` query parameter accepts `strategy`, `establishment`, `offerings`, `models`, `opssuite`, `compliance`, `demo`, `prism` or `general`. For example, [contact.html?interest=demo](contact.html?interest=demo) selects the EQIP demo and [contact.html?interest=prism](contact.html?interest=prism) selects the PRISM AI demo.
+The `interest` query parameter accepts `strategy`, `establishment`, `offerings`, `models`, `compliance`, `opssuite`, `demo`, `prism` or `general`. For example, [contact.html?interest=demo](contact.html?interest=demo) selects the EQIP demo and [contact.html?interest=prism](contact.html?interest=prism) selects the PRISM AI demo.
 
 ### Connect an inquiry endpoint
 

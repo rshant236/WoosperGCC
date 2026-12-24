@@ -116,7 +116,7 @@ Changed on 24 December 2026 and checked through the local server in Chrome.
 Added on 24 December 2026 and checked through the local server in Chrome.
 
 - New page compliance-suite.html: hero with the compliance dial, sticky section links, the challenge, six coverage areas, a five-step process with the client's approval step, a sample compliance calendar, why Woosper, FAQ and a contact banner. It uses techsuite.css for shared framework parts and compliance.css for its own.
-- Added Compliance Suite to the Frameworks menu after OpsSuite, described as managed compliance, and marked current on its page. Added the Compliance Suite option to the contact form; contact.html?interest=compliance selects it. The Finance, Tax & Regulatory page links to it from Compliance Advisory.
+- Added Compliance Suite to the top of the Frameworks menu, above OpsSuite, described as managed compliance, and marked current on its page. Added the Compliance Suite option to the contact form; contact.html?interest=compliance selects it. The Finance, Tax & Regulatory page links to it from Compliance Advisory.
 - Reviewed the full page at 1440 pixels and the hero, coverage cards and calendar at 375 pixels. Hid the calendar's entity tag on phones so its title fits.
 - Clicked the section links on a phone-sized screen. Each section starts 16 pixels below the sticky row, and only the current link is underlined.
 - Loaded all 34 pages at 360, 776, 900, 1024 and 1440 pixels. None overflowed horizontally. The site checker found no broken links, images, anchors or contact interest values, and the page has one h1 with no skipped heading levels.

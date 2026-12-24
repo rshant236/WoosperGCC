@@ -11,10 +11,10 @@ const modelsMenu = menu.querySelector('#engagement-menu');
 frameworksMenu.innerHTML = `
   <ul class="engagement-options frameworks-options">
     <li>
-      <a href="opssuite.html"><strong>OpsSuite</strong><span>Business operations</span></a>
+      <a href="compliance-suite.html"><strong>Compliance Suite</strong><span>Managed compliance</span></a>
     </li>
     <li>
-      <a href="compliance-suite.html"><strong>Compliance Suite</strong><span>Managed compliance</span></a>
+      <a href="opssuite.html"><strong>OpsSuite</strong><span>Business operations</span></a>
     </li>
     <li class="frameworks-group">
       <span class="frameworks-heading" id="techsuite-heading">TechSuite</span>
