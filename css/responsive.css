@@ -95,7 +95,7 @@
   .offerings-office { grid-area: office; }
   .offerings-operations { grid-area: operations; }
   .offerings-marketing { grid-area: marketing; }
-  .offerings-columns > li > :is(a, .offerings-heading) { font-size: clamp(1.075rem, 1.5vw, 1.25rem); }
+  .offerings-columns > li > a { font-size: clamp(1.075rem, 1.5vw, 1.25rem); }
   .offerings-columns ul a { padding-block: 5px; font-size: .875rem; }
   .offerings-marketing { align-self: start; }
   .slide, .inner-hero { min-height: clamp(510px, 44vw, 720px); flex-direction: row; align-items: center; background: #fafbfc; }

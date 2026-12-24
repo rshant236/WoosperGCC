@@ -70,14 +70,8 @@ offeringsMenu.innerHTML = `
       </ul>
     </li>
     <li class="offerings-marketing">
-      <span class="offerings-heading">Build a Marketing Team</span>
-      <ul>
-        <li>
-          <a class="offerings-mmb" href="mmb-intelligence.html">
-            <img src="assets/logos/mmb-intelligence.svg" width="172" height="43" alt="Explore MMB Intelligence">
-          </a>
-        </li>
-      </ul>
+      <a href="marketing-as-a-service.html">Build a Marketing Team</a>
+      <p>Run marketing from your center with a dedicated team.</p>
     </li>
   </ul>`;
 modelsMenu.innerHTML = `

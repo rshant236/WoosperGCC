@@ -3,7 +3,6 @@
 /* Hero */
 .product-brand { display: flex; align-items: center; flex-wrap: wrap; gap: 14px; }
 .prism-logo { width: 152px; height: auto; }
-.product-maker { padding-left: 14px; border-left: 1px solid #ffffff3d; color: #c3cbe6; font-size: .84rem; line-height: 1.4; }
 .product-hero .product-kicker { max-width: none; margin: 28px 0 0; font-size: .78rem; line-height: 1.4; letter-spacing: .135em; }
 .product-hero .product-kicker + h1 { margin-top: 0; }
 

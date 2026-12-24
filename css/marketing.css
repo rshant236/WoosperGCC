@@ -1,0 +1,40 @@
+/* Build a Marketing Team page (marketing-as-a-service.html). Loads after responsive.css. */
+
+/* Model comparison: who each model suits */
+.compare-cols .fit { margin-top: 8px; color: var(--text); font-size: .9375rem; line-height: 1.45; }
+.compare-cols .featured .fit { color: #c9d0ea; }
+
+/* Governance: the operating rhythm */
+.rhythm { margin-top: 14px; counter-reset: rhythm; }
+.rhythm li {
+  position: relative; padding: 10px 0 10px 36px; border-top: 1px solid var(--line);
+  font-size: .9375rem; line-height: 1.5; counter-increment: rhythm;
+}
+.rhythm li::before {
+  content: counter(rhythm); position: absolute; left: 0; top: 10px; display: grid; place-items: center;
+  width: 24px; height: 24px; border-radius: 50%; background: var(--navy); color: white;
+  font-size: .75rem; font-weight: 700; line-height: 1;
+}
+.rhythm strong { color: var(--ink); font-weight: 650; }
+
+@media (min-width: 640px) {
+  .gov-lists > .gov-rhythm { grid-column: 1 / -1; }
+  .rhythm { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 24px; }
+}
+
+/* MMB Intelligence product */
+.mmb-product { display: grid; align-items: center; gap: clamp(32px, 4vw, 60px); }
+.mmb-product > * { min-width: 0; }
+.mmb-wordmark { display: block; width: 172px; height: auto; margin: 6px 0 22px; }
+.mmb-product p:not(.eyebrow) { max-width: 52ch; margin-top: 16px; }
+.mmb-product .button { margin-top: 28px; }
+.mmb-dashboard {
+  padding: clamp(12px, 2vw, 26px); border: 1px solid #495785; border-radius: 16px;
+  background: linear-gradient(145deg, #3a4c7e, var(--night)); box-shadow: 0 24px 45px -26px #20294e8f;
+}
+.mmb-dashboard img { width: 100%; height: auto; border-radius: 8px; background: white; }
+.mmb-dashboard figcaption { margin-top: 12px; color: #e5e9f8; font-size: .8rem; line-height: 1.4; }
+
+@media (min-width: 820px) {
+  .mmb-product { grid-template-columns: minmax(0, 1fr) minmax(0, 1.22fr); }
+}

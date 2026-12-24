@@ -17,6 +17,7 @@ WoosperGCC/
 │   ├── case-study.css            EQIP and PRISM AI case study pages
 │   ├── opssuite.css              OpsSuite page
 │   ├── compliance.css            Corporate Compliance page
+│   ├── marketing.css             Build a Marketing Team page, including the MMB Intelligence product section
 │   └── mmb-intelligence.css      MMB Intelligence page
 ├── js/
 │   └── main.js                   Menus, current page, mobile navigation, slides and contact form
@@ -50,19 +51,19 @@ The Vercel project woosper-gcc deploys from this repository. Every push to main 
 | [PRISM AI](prism.html) | MoogleLabs’ AI governance platform: the visibility problem, observe–evaluate–govern platform, nine capabilities, governed agent flow, value, enterprise readiness, a case study section that links to the PRISM AI case study, and demo inquiry |
 | [PRISM AI Case Study](prism-case-study.html) | From alert to root cause in one place, a representative scenario: target figures, about PRISM AI, the challenge, the four-stage approach, target results against an assumed baseline, story from the field and why work with us |
 | [Offerings](offerings.html) | Setup, hiring, engineering, quality, scaling and governance, with a directory linking to every offering page |
-| [MMB Intelligence](mmb-intelligence.html) | Make My Brand Labs' AI-powered brand analysis and how a GCC marketing team can use the recommendations |
+| [MMB Intelligence](mmb-intelligence.html) | Make My Brand Labs' AI-powered brand analysis and how a GCC marketing team can use the recommendations. No longer linked from the menu: the Build a Marketing Team page now presents MMB Intelligence in its product section. |
 | [Engagement Models](engagement-models.html) | Side-by-side comparison and links to each model’s stages, responsibilities and handover or expansion decisions |
 | [Contact Us](contact.html) | Inquiry form, contact details and the [local privacy notice](contact.html#privacy) |
 
 ### Offering pages
 
-Each item in the Offerings menu has its own page. Each page has the same sections as the matching ANSR offering page, apart from ANSR’s Featured Content article listings, which are left out. The copy is original Woosper text. The menu also lists [Corporate Compliance](compliance-suite.html) as the first link under Hire and Grow Your Team. That page has its own layout and is described under [Pages](#pages).
+Each item in the Offerings menu has its own page. Each page has the same sections as the matching ANSR offering page, apart from ANSR’s Featured Content article listings, which are left out. The copy is original Woosper text. The menu also lists [Corporate Compliance](compliance-suite.html) as the first link under Hire and Grow Your Team. That page has its own layout and is described under [Pages](#pages). The Build a Marketing Team heading links to [Marketing as a Service](marketing-as-a-service.html).
 
 - **Category pages** (Workspace, Talent Solutions, Business Operations): hero, areas of expertise cards that link to each service, contact banner. Research & Advisory adds a Benefits section and its areas are not linked.
 - **Workspace services**: hero, a written overview, contact banner.
 - **Talent services and Talent Lifecycle Management**: hero, capability rows that alternate artwork and text, Benefits (except Talent Intelligence and Employer Branding), contact banner. AI-led Screening also shows the leadership team, read from the home page’s list when the pages are generated.
 - **Finance, Tax & Regulatory**: hero, finance, tax and regulatory service groups, Benefits, contact banner.
-- **Marketing as a Service**: hero, key figures, what the pods deliver, pilot banner, comparison with hiring or an agency, statement, how it works, governance, 90-day pilot, AI-native approach, why Woosper, founder, illustrative examples, contact banner.
+- **Marketing as a Service** (titled Build a Marketing Team): hero with a Pexels photo of a marketing team (credited in SOURCES), the four capability pods, comparison with hiring or an agency, statement, how it works, governance with the operating rhythm, 90-day pilot, AI-native approach, MMB Intelligence product overview, why Woosper, contact banner.
 
 | Category | Service pages |
 | --- | --- |
@@ -70,7 +71,7 @@ Each item in the Offerings menu has its own page. Each page has the same section
 | [Workspace](workspace.html) | [Workspace Strategy](workspace-strategy.html), [Leasing & Research](leasing-research.html), [Workspace Design & Insights](workspace-design-insights.html), [Build & Construction](build-construction.html), [Integrated IT Infrastructure](integrated-it-infrastructure.html), [Hospitality & Workspace Operations](hospitality-workspace-operations.html) |
 | [Talent Solutions](talent-solutions.html) | [Talent Intelligence](talent-intelligence.html), [Employer Branding](employer-branding.html), [Talent Sourcing](talent-sourcing.html), [AI-led Screening](ai-led-screening.html), [Employer of Record](employer-of-record.html), [Total Rewards](total-rewards.html), [Talent Management](talent-management.html) |
 | [Business Operations](business-operations.html) | [Finance, Tax & Regulatory](finance-tax-regulatory.html), [Talent Lifecycle Management](talent-lifecycle-management.html) |
-| [Marketing as a Service](marketing-as-a-service.html) | Hidden draft covering the capability pods, a model comparison and the pilot. The public menu links to MMB Intelligence under Build a Marketing Team. |
+| [Marketing as a Service](marketing-as-a-service.html) | None. The page is titled Build a Marketing Team, the heading that links to it in the Offerings menu, and showcases MMB Intelligence in a product section. |
 
 ### Engagement model pages
 
