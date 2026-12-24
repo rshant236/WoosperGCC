@@ -36,11 +36,10 @@ offeringsMenu.innerHTML = `
       <p>Shortlist cities, benchmark costs and decide which work your center should own.</p>
     </li>
     <li class="offerings-list offerings-team">
-      <a href="compliance-suite.html">Compliance Suite</a>
-      <p>Handle registrations, filings and documentation as you set up your company.</p>
       <a href="talent-solutions.html">Hire and Grow Your Team</a>
       <p>Plan the roles you need, recruit for them and help your team develop.</p>
       <ul>
+        <li><a href="compliance-suite.html">Corporate Compliance</a></li>
         <li><a href="talent-intelligence.html">Talent Benchmarking</a></li>
         <li><a href="total-rewards.html">Compensation &amp; Benefits</a></li>
         <li><a href="employer-branding.html">Talent Attraction</a></li>

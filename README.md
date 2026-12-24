@@ -8,14 +8,15 @@ The site is live at [woosper-gcc.vercel.app](https://woosper-gcc.vercel.app).
 
 ```text
 WoosperGCC/
-├── *.html                        34 standalone pages, listed under Pages below
+├── *.html                        36 standalone pages, listed under Pages below
 ├── css/
 │   ├── variables.css             Theme colors, font declarations and shared measurements
 │   ├── style.css                 Shared components
 │   ├── responsive.css            Breakpoints
-│   ├── techsuite.css             Hero and section links for EQIP, PRISM AI and OpsSuite
+│   ├── techsuite.css             Hero and section links for EQIP, PRISM AI and OpsSuite, and the case study results panel
+│   ├── case-study.css            EQIP and PRISM AI case study pages
 │   ├── opssuite.css              OpsSuite page
-│   ├── compliance.css            Compliance Suite page
+│   ├── compliance.css            Corporate Compliance page
 │   └── mmb-intelligence.css      MMB Intelligence page
 ├── js/
 │   └── main.js                   Menus, current page, mobile navigation, slides and contact form
@@ -42,10 +43,12 @@ The Vercel project woosper-gcc deploys from this repository. Every push to main 
 | Page | Purpose |
 | --- | --- |
 | [Home](index.html) | GCC overview, operating experience, offerings, delivery models, the OpsSuite and TechSuite frameworks and leadership |
-| [EQIP](frameworks.html) | EQIP, Woosper’s managed QA suite: how it captures, connects and validates business and software knowledge, with its 11 capabilities, use cases, a worked change example, field results and demo inquiry |
+| [EQIP](frameworks.html) | EQIP, Woosper’s managed QA suite: how it captures, connects and validates business and software knowledge, with its 11 capabilities, use cases, a worked change example, field results and demo inquiry. A case study section links to the EQIP case study |
+| [EQIP Case Study](eqip-case-study.html) | Faster testing and fewer escaped defects on a 50-module real estate SaaS platform: key results, snapshot, the challenge, the four-stage approach, time saved by activity, quality and defect measures, lessons and why work with us |
 | [OpsSuite](opssuite.html) | The six OpsSuite products, PeopleHub, ProjectPulse, Portfolio360, FinCore, AssistHub and AssetTrack, with their features, sample screens, shared platform, a new-joiner example and demo inquiry |
-| [Compliance Suite](compliance-suite.html) | Compliance handled during company setup: the challenge, the four areas covered (registrations, regulatory requirements, documentation and statutory filings), the plan-to-handover process with client approval, a sample setup checklist, why Woosper, FAQ and inquiry |
-| [PRISM AI](prism.html) | MoogleLabs’ AI governance platform: the visibility problem, observe–evaluate–govern platform, nine capabilities, governed agent flow, value, enterprise readiness and demo inquiry |
+| [Corporate Compliance](compliance-suite.html) | Compliance handled during company setup: the challenge, the four areas covered (registrations, regulatory requirements, documentation and statutory filings), the plan-to-handover process with client approval, a sample setup checklist, why Woosper, FAQ and inquiry |
+| [PRISM AI](prism.html) | MoogleLabs’ AI governance platform: the visibility problem, observe–evaluate–govern platform, nine capabilities, governed agent flow, value, enterprise readiness, a case study section that links to the PRISM AI case study, and demo inquiry |
+| [PRISM AI Case Study](prism-case-study.html) | From alert to root cause in one place, a representative scenario: target figures, about PRISM AI, the challenge, the four-stage approach, target results against an assumed baseline, story from the field and why work with us |
 | [Offerings](offerings.html) | Setup, hiring, engineering, quality, scaling and governance, with a directory linking to every offering page |
 | [MMB Intelligence](mmb-intelligence.html) | Make My Brand Labs' AI-powered brand analysis and how a GCC marketing team can use the recommendations |
 | [Engagement Models](engagement-models.html) | Side-by-side comparison and links to each model’s stages, responsibilities and handover or expansion decisions |
@@ -53,7 +56,7 @@ The Vercel project woosper-gcc deploys from this repository. Every push to main 
 
 ### Offering pages
 
-Each item in the Offerings menu has its own page. Each page has the same sections as the matching ANSR offering page, apart from ANSR’s Featured Content article listings, which are left out. The copy is original Woosper text. The menu also lists [Compliance Suite](compliance-suite.html) as its own heading above Hire and Grow Your Team. That page has its own layout and is described under [Pages](#pages).
+Each item in the Offerings menu has its own page. Each page has the same sections as the matching ANSR offering page, apart from ANSR’s Featured Content article listings, which are left out. The copy is original Woosper text. The menu also lists [Corporate Compliance](compliance-suite.html) as the first link under Hire and Grow Your Team. That page has its own layout and is described under [Pages](#pages).
 
 - **Category pages** (Workspace, Talent Solutions, Business Operations): hero, areas of expertise cards that link to each service, contact banner. Research & Advisory adds a Benefits section and its areas are not linked.
 - **Workspace services**: hero, a written overview, contact banner.
@@ -75,13 +78,13 @@ The Engagement Models dropdown links to [BOT](bot.html), [BOTT](bott.html), [Ded
 
 ### Framework pages
 
-The Frameworks dropdown links to [OpsSuite](opssuite.html) and, under a TechSuite heading, to [EQIP](frameworks.html) and [Prism](prism.html). The Frameworks label opens the dropdown rather than a page. The EQIP page is saved as frameworks.html. The dropdown needs JavaScript, so the footer also links to EQIP. Below its tagline, the footer links to the [Seasia Group of Companies](https://www.groupseasia.com/).
+The Frameworks dropdown links to [OpsSuite](opssuite.html) and, under a TechSuite heading, to [EQIP](frameworks.html) and [Prism](prism.html). The Frameworks label opens the dropdown rather than a page. The EQIP page is saved as frameworks.html. The dropdown needs JavaScript, so the footer also links to EQIP. The header and footer show "A Seasia Group Company" under the Woosper logo. In the footer the line links to the [Seasia Group](https://www.groupseasia.com/) site.
 
 On the home page, the Woosper frameworks section shows two panels. OpsSuite lists PeopleHub, ProjectPulse, Portfolio360, FinCore, AssistHub and AssetTrack, and each tile opens that product’s section on opssuite.html. TechSuite links to EQIP and PRISM AI. The OpsSuite marks are inline SVG in index.html, and their colors are set in style.css. The section’s Explore Frameworks button opens frameworks.html. The OpsSuite page links [techsuite.css](css/techsuite.css) for its hero and section links, then [opssuite.css](css/opssuite.css) for its own parts. Each product’s screen is HTML with invented sample data and is labeled as illustrative.
 
 The EQIP and PRISM AI pages share [techsuite.css](css/techsuite.css), linked after responsive.css. Below each hero, a sticky row of section links stays under the header. [main.js](js/main.js) underlines the section in view and scrolls the row on narrow screens so the current link stays visible. The PRISM AI logo is inline SVG in prism.html. Both hero diagrams and the PRISM AI trace view are drawn in HTML and SVG, so they need no image files.
 
-All 34 pages are standalone HTML. Navigation and footer markup are present in each file so they work when opened directly. Apply changes to these shared areas across every HTML file. The Frameworks, Offerings and Engagement Models submenus are defined in [main.js](js/main.js), which also highlights the current page and handles mobile navigation, manual slides, form validation and draft preparation. The theme, font declarations and shared measurements live in [variables.css](css/variables.css). See [style.css](css/style.css) for components and [responsive.css](css/responsive.css) for breakpoints. The accordions use native HTML details and summary elements.
+All 36 pages are standalone HTML. Navigation and footer markup are present in each file so they work when opened directly. Apply changes to these shared areas across every HTML file. The Frameworks, Offerings and Engagement Models submenus are defined in [main.js](js/main.js), which also highlights the current page and handles mobile navigation, manual slides, form validation and draft preparation. The theme, font declarations and shared measurements live in [variables.css](css/variables.css). See [style.css](css/style.css) for components and [responsive.css](css/responsive.css) for breakpoints. The accordions use native HTML details and summary elements.
 
 ## Contact form
 

@@ -1,0 +1,99 @@
+/* Case study pages: EQIP (eqip-case-study.html) and PRISM AI (prism-case-study.html). Loads after
+   techsuite.css, which holds the hero, section links and the key results panel (.case-figures). */
+
+/* Hero */
+.case-hero .crumbs { margin-bottom: 26px; }
+.case-hero .crumbs ol { color: #aab4d4; }
+.case-hero .crumbs li + li::before { color: #7e8bb3; }
+.case-hero .crumbs a { color: white; }
+.case-hero .crumbs a:hover { color: #ffb3a8; }
+.case-hero .crumbs [aria-current] { color: #dce1f1; }
+.case-hero .case-figures { margin-top: 8px; }
+
+/* Snapshot */
+.snapshot-grid {
+  display: grid; grid-auto-flow: dense; gap: 1px; margin-top: 40px; overflow: hidden;
+  border: 1px solid var(--line); border-radius: var(--radius); background: var(--line);
+}
+.snapshot-grid > div { padding: 20px 22px; background: var(--paper); }
+.snapshot-grid dt { color: var(--rust); font-size: .76rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
+.snapshot-grid dd { margin-top: 6px; color: var(--ink); font: 650 1.05rem/1.4 var(--heading); letter-spacing: -.02em; }
+
+/* Challenge */
+.case-challenge .big-question { margin-top: 0; }
+
+/* Results tables. Below 760px each row becomes a card labelled from data-label. */
+.case-table-wrap { margin-top: 40px; padding: 6px clamp(16px, 2vw, 26px); border: 1px solid #e1e5ee; border-radius: var(--radius); background: var(--paper); }
+.case-table { width: 100%; border-collapse: collapse; font-size: .9375rem; line-height: 1.45; font-variant-numeric: tabular-nums; }
+.case-table th, .case-table td { padding: 14px 12px; text-align: left; vertical-align: top; }
+.case-table :is(th, td):first-child { padding-left: 0; }
+.case-table :is(th, td):last-child { padding-right: 0; }
+.case-table thead th { color: var(--navy); font-size: .72rem; font-weight: 700; letter-spacing: .08em; line-height: 1.35; text-transform: uppercase; vertical-align: bottom; }
+.case-table tbody tr { border-top: 1px solid var(--line); }
+.case-table tbody th { color: var(--ink); font-weight: 600; }
+.case-table td { color: var(--text); }
+.case-table .num { text-align: right; white-space: nowrap; }
+.case-table .key { color: var(--ink); font-weight: 650; }
+.case-table tfoot tr { border-top: 2px solid var(--navy); }
+.case-table tfoot :is(th, td) { color: var(--ink); font-weight: 750; }
+.case-table tfoot .key { color: var(--rust); }
+
+/* Highlights under the time table */
+.case-highlights { display: grid; gap: 16px; margin-top: 24px; }
+.case-highlights li { padding: 20px 22px; border-left: 3px solid var(--coral); border-radius: 0 var(--radius) var(--radius) 0; background: var(--paper); }
+.case-highlights strong { display: block; color: var(--ink); font: 750 clamp(1.4rem, 2vw, 1.75rem)/1.15 var(--heading); letter-spacing: -.03em; }
+.case-highlights p { margin-top: 8px; font-size: .9375rem; line-height: 1.55; }
+
+/* Method notes */
+.case-notes { max-width: 900px; margin-top: 36px; }
+.case-notes ul { display: grid; gap: 10px; max-width: 78ch; padding: 0 0 22px 20px; list-style: disc; font-size: .9375rem; line-height: 1.6; }
+.case-notes li::marker { color: var(--coral); }
+
+/* Challenge cards (PRISM AI) */
+.challenge-grid { display: grid; gap: 16px; margin-top: 44px; }
+.challenge-grid li { display: flex; flex-direction: column; gap: 10px; padding: 24px; border: 1px solid #e1e5ee; border-radius: var(--radius); background: var(--paper); }
+.challenge-grid .number { color: var(--rust); }
+.challenge-grid h3 { font-size: 1.125rem; line-height: 1.35; letter-spacing: -.025em; }
+.challenge-grid h3 + p { margin-top: 0; font-size: .9375rem; line-height: 1.55; }
+
+/* Story from the field (PRISM AI): before and after */
+.case-story .reality-tags { margin-top: 24px; }
+.story-split { display: grid; gap: 16px; }
+.story-split li { padding: clamp(22px, 2.2vw, 30px); border: 1px solid #e1e5ee; border-radius: var(--radius); background: var(--soft); }
+.story-split .number { color: var(--rust); }
+.story-split p { margin-top: 12px; color: var(--ink); font-size: 1rem; line-height: 1.65; }
+
+/* Lessons (EQIP) */
+.lesson-grid { display: grid; gap: 18px; margin-top: 44px; }
+.lesson-grid li { padding: clamp(22px, 2.2vw, 30px); border: 1px solid #e1e5ee; border-radius: var(--radius); background: var(--paper); }
+.lesson-grid .number { color: var(--rust); }
+.lesson-grid p { margin-top: 14px; color: var(--ink); font-size: 1rem; line-height: 1.6; }
+
+.case-why .story-note { margin-top: 24px; }
+
+@media (max-width: 759px) {
+  .case-table thead { position: absolute; overflow: hidden; width: 1px; height: 1px; clip-path: inset(50%); white-space: nowrap; }
+  .case-table, .case-table tbody, .case-table tfoot, .case-table tr, .case-table th, .case-table td { display: block; }
+  .case-table tr { padding: 16px 0; }
+  .case-table tbody tr:first-child { border-top: 0; }
+  .case-table tr > th { padding: 0 0 8px; font-size: 1rem; }
+  .case-table td { display: flex; justify-content: space-between; gap: 16px; padding: 5px 0; text-align: right; }
+  .case-table td::before { content: attr(data-label); color: var(--text); font-weight: 500; text-align: left; }
+  .case-table .num { white-space: normal; }
+}
+@media (min-width: 640px) {
+  .snapshot-grid, .challenge-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .snapshot-grid .wide { grid-column: span 2; }
+}
+@media (min-width: 760px) {
+  .case-highlights { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (min-width: 900px) {
+  .lesson-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (min-width: 1000px) {
+  .snapshot-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+@media (min-width: 1100px) {
+  .challenge-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}

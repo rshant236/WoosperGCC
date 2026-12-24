@@ -73,6 +73,9 @@ p + p { margin-top: 16px; }
 .header-inner { display: flex; align-items: center; justify-content: space-between; min-height: var(--header); flex-wrap: wrap; }
 .brand { display: inline-flex; min-height: 44px; align-items: center; }
 .brand img { width: clamp(144px, 12.5vw, 188px); }
+/* The group line sits under the header logo, left-aligned with it. */
+.header-inner .brand { flex-direction: column; align-items: flex-start; justify-content: center; gap: 3px; }
+.brand-group { color: var(--text); font: 500 clamp(.75rem, .9vw, .8125rem)/1.2 var(--body); letter-spacing: .01em; white-space: nowrap; }
 #navigation { display: flex; flex-direction: column; width: 100%; gap: 2px; padding: 12px 0 24px; }
 #navigation > a:not(.button), .nav-disclosure-link { color: var(--ink); position: relative; padding: 12px 0; font-weight: 550; font-size: .975rem; letter-spacing: -.02em; }
 #navigation > a:not(.button)::after, .nav-disclosure-link::after { content: ""; height: 2px; position: absolute; inset: auto 0 7px; background: var(--coral); transform: scaleX(0); transform-origin: left; transition: transform var(--ease); }
@@ -111,8 +114,6 @@ p + p { margin-top: 16px; }
   content: ""; display: block; width: 26px; height: 3px; margin-bottom: 10px; background: var(--coral);
 }
 .offerings-columns p { margin-top: 7px; color: var(--text); font-size: .875rem; line-height: 1.5; }
-/* Hire and Grow Your Team follows Compliance Suite in the same column. */
-.offerings-columns > li > p + a { margin-top: 30px; }
 .offerings-columns ul { margin-top: 12px; }
 .offerings-columns ul a { padding-block: 10px; font-size: .9375rem; font-weight: 560; line-height: 1.4; letter-spacing: -.015em; }
 .offerings-columns ul .offerings-mmb {
@@ -342,7 +343,7 @@ footer { font-size: .9375rem; }
 .foot-main, .foot-main nav, .foot-contact, .legal { display: flex; flex-direction: column; align-items: flex-start; }
 .foot-main { padding: 52px 0; gap: 32px; }
 .foot-main p { max-width: 340px; margin-top: 12px; }
-.foot-main .foot-group { margin-top: 10px; }
+.foot-main .foot-group { margin-top: 4px; font-size: .875rem; }
 .foot-group a { color: var(--ink); font-weight: 600; white-space: nowrap; }
 .foot-group .icon { display: inline-block; width: 14px; height: 14px; margin-left: 4px; vertical-align: -1px; }
 .foot-main nav a, .foot-contact a { padding: 8px 0; }

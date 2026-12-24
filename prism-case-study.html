@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PRISM AI: From Alert to Root Cause in One Place | Woosper</title>
+  <meta name="description" content="A representative PRISM AI scenario: an online retailer brings logs, metrics, traces and LLM calls into one place, with targets set against an assumed baseline.">
+  <meta name="theme-color" content="#2d3560">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Woosper">
+  <meta property="og:title" content="PRISM AI: From Alert to Root Cause in One Place | Woosper">
+  <meta property="og:description" content="A representative PRISM AI scenario: an online retailer brings logs, metrics, traces and LLM calls into one place, with targets set against an assumed baseline.">
+  <meta property="og:image" content="assets/images/team-1536.webp">
+  <link rel="icon" href="assets/icons/favicon.png">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/techsuite.css">
+  <link rel="stylesheet" href="css/case-study.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"PRISM AI: From Alert to Root Cause in One Place | Woosper","description":"A representative PRISM AI scenario: an online retailer brings logs, metrics, traces and LLM calls into one place, with targets set against an assumed baseline.","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"Woosper GCC"},"about":{"@type":"SoftwareApplication","name":"PRISM AI","applicationCategory":"DeveloperApplication","creator":{"@type":"Organization","name":"MoogleLabs"}}}</script>
+  <script defer src="js/main.js"></script>
+</head>
+<body class="page-product page-prism">
+  <a href="#main" class="skip">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html" aria-label="Woosper home, A Seasia Group Company"><img src="assets/logos/woosper.webp" width="626" height="136" alt="Woosper"><span class="brand-group">A Seasia Group Company</span></a>
+      <button class="menu-toggle" type="button" aria-controls="navigation" aria-expanded="false" aria-label="Menu" hidden><span></span><span></span><span></span></button>
+      <nav aria-label="Main" id="navigation">
+        <div class="nav-disclosure frameworks-nav">
+          <button class="nav-disclosure-toggle nav-disclosure-label" type="button" aria-expanded="false" aria-controls="frameworks-menu"><span class="nav-disclosure-link">Frameworks</span><svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m3 6 5 5 5-5"/></svg></button>
+          <div id="frameworks-menu" hidden></div>
+        </div>
+        <div class="nav-disclosure">
+          <a class="nav-disclosure-link" href="offerings.html">Offerings</a>
+          <button class="nav-disclosure-toggle" type="button" aria-label="Offerings submenu" aria-expanded="false" aria-controls="offerings-menu" hidden>
+            <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m3 6 5 5 5-5"/></svg>
+          </button>
+          <div id="offerings-menu" hidden></div>
+        </div>
+        <div class="nav-disclosure engagement-nav">
+          <a class="nav-disclosure-link" href="engagement-models.html">Engagement Models</a>
+          <button class="nav-disclosure-toggle" type="button" aria-label="Engagement Models submenu" aria-expanded="false" aria-controls="engagement-menu" hidden>
+            <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m3 6 5 5 5-5"/></svg>
+          </button>
+          <div id="engagement-menu" hidden></div>
+        </div>
+        <a href="contact.html" class="button primary">Contact Us<svg class="icon i-out" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+
+    <section class="section dark product-hero case-hero">
+      <div class="wrap grid">
+        <div>
+          <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="index.html">Home</a></li><li><a href="prism.html">PRISM AI</a></li><li><span aria-current="page">Case Study</span></li></ol></nav>
+          <div class="product-brand"><svg class="prism-logo" viewBox="0 0 160 48" fill="none" role="img" aria-label="PRISM AI">
+          <g transform="scale(0.75)">
+            <path d="M30 4L53 18Q56 20 56 24V40Q56 44 53 46L39 54L23 44V31L30 26V4Z" fill="#F59E0B"/>
+            <path d="M30 4V26L23 31L8 23V20Q8 18 11 16L27 5Q28 4 30 4Z" fill="#2563EB"/>
+            <path d="M8 22L23 31V43L11 59Q8 62 8 57V22Z" fill="#14B8A6"/>
+            <path d="M23 43L39 54L11 60L23 43Z" fill="#1D4ED8"/>
+            <path d="M24 23Q24 20 27 22L43 31Q46 33 43 35L27 44Q24 46 24 42V23Z" fill="#FFFFFF"/>
+            <path d="M30 4L53 18Q56 20 56 24V40Q56 44 53 46L39 54L11 60Q8 61 8 57V20Q8 18 11 16L27 5Q28 4 30 4Z" stroke="#07143D" stroke-width="1.5" stroke-linejoin="round"/>
+          </g>
+          <text x="52" y="30" font-family="Inter, Arial, sans-serif" font-size="21" font-weight="800"><tspan fill="#EEF0F5">Prism</tspan><tspan fill="#1677FF">AI</tspan></text>
+        </svg><span class="product-maker">by MoogleLabs</span></div>
+          <p class="eyebrow product-kicker">PRISM AI Case Study · Representative scenario</p>
+          <h1>From Alert to Root Cause in One Place</h1>
+          <p>In this representative scenario, an online retailer with an AI support assistant brings its logs, metrics, traces and LLM calls into PRISM AI. The figures are targets set against an assumed baseline.</p>
+          <div class="actions"><a class="button primary" href="contact.html?interest=prism">Book a Demo<svg class="icon i-arrow" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a><a class="button outline" href="#results">See the Results<svg class="icon i-down" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16m-6-6 6 6 6-6"/></svg></a></div>
+        </div>
+        <figure class="case-figures">
+          <p class="figures-tag">Targets</p>
+          <ul>
+            <li><strong>67%</strong><span>Faster to root cause</span><small>From 90 to 30 minutes</small></li>
+            <li><strong>75%</strong><span>Fewer alerts per incident</span><small>From 20 to 5</small></li>
+            <li><strong>95%</strong><span>LLM and agent calls traced</span><small>Up from 0%</small></li>
+            <li><strong>20%</strong><span>Lower monthly LLM spend</span><small>From $10,000 to $8,000</small></li>
+          </ul>
+          <figcaption>Targets against an assumed baseline, from a representative scenario. They are not measured results.</figcaption>
+        </figure>
+      </div>
+    </section>
+    <nav class="product-subnav" aria-label="Case study sections">
+      <div class="wrap">
+        <span class="product-subnav-name">PRISM AI Case Study</span>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#challenge">Challenge</a></li>
+          <li><a href="#approach">Approach</a></li>
+          <li><a href="#results">Results</a></li>
+          <li><a href="#story">Story</a></li>
+          <li><a href="#why">Why work with us</a></li>
+        </ul>
+        <a class="button primary" href="contact.html?interest=prism">Book a Demo</a>
+      </div>
+    </nav>
+
+    <section class="section" id="about">
+      <div class="wrap">
+        <div class="product-intro">
+          <p class="eyebrow">About PRISM AI</p>
+          <h2>Observability for Modern Systems and the AI Inside Them</h2>
+          <p class="lead">PRISM AI is an observability platform for modern systems and the AI features inside them. It brings logs, metrics, traces and LLM calls together, spots anomalies early and explains what broke in plain language. It serves on-call engineers, AI teams and engineering leaders.</p>
+        </div>
+        <dl class="snapshot-grid" aria-label="The scenario at a glance">
+          <div><dt>Scenario</dt><dd>Representative</dd></div>
+          <div class="wide"><dt>Business</dt><dd>An online retailer with an AI support assistant</dd></div>
+          <div><dt>Figures</dt><dd>Assumed baseline before, targets after</dd></div>
+          <div class="wide"><dt>Starting point</dt><dd>Each team watched its own dashboard</dd></div>
+          <div class="wide"><dt>Rollout</dt><dd>Checkout first, then the assistant, alongside existing tools</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="section surface" id="challenge">
+      <div class="wrap">
+        <div class="product-intro">
+          <p class="eyebrow">The challenge</p>
+          <h2>Finding the One Signal That Matters</h2>
+          <p class="lead">When something breaks, engineers hunt across separate tools for the one signal that matters, while users wait. AI features make this harder, because their latency, errors and cost are often invisible.</p>
+        </div>
+        <ol class="challenge-grid">
+          <li><span class="number">01</span><h3>Scattered data</h3><p>Logs, metrics and traces sit in separate tools, so no one sees the full picture.</p></li>
+          <li><span class="number">02</span><h3>Alert fatigue</h3><p>One fault triggers many alerts, and the real incident gets lost in the noise.</p></li>
+          <li><span class="number">03</span><h3>Slow root cause</h3><p>Teams search and guess for about 90 minutes per incident (assumed baseline).</p></li>
+          <li><span class="number">04</span><h3>Late detection</h3><p>Customers often notice a problem before the team does.</p></li>
+          <li><span class="number">05</span><h3>Rising AI costs</h3><p>Token spend grows, with no clear view of what is driving it.</p></li>
+          <li><span class="number">06</span><h3>Black-box AI agents</h3><p>When an agent gives a slow or failed response, no one can see which step went wrong.</p></li>
+          <li><span class="number">07</span><h3>Dependence on experts</h3><p>Only a few people know every tool and its query syntax.</p></li>
+          <li><span class="number">08</span><h3>No shared view</h3><p>Leaders wait for engineers to explain system health.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section eqip-method" id="approach">
+      <div class="wrap grid">
+        <div>
+          <p class="eyebrow">Our approach</p>
+          <h2>Assess, Design, Implement, Monitor</h2>
+          <p>PRISM AI is introduced in four stages, starting from the services, AI features and tools the team already has, and how it handles incidents today.</p>
+          <div class="photo"><img src="assets/images/team-1536.webp" width="1536" height="1024" loading="lazy" alt="Colleagues reviewing a project together on a laptop in a glass-walled office"></div>
+        </div>
+        <ol class="process">
+          <li><span>01</span><h3>Assess</h3><p>Map services, AI features and current tools, and record how incidents are handled today.</p></li>
+          <li><span>02</span><h3>Design</h3><p>Choose which sources to connect first and which anomalies should raise an alert.</p></li>
+          <li><span>03</span><h3>Implement</h3><p>Connect logs, metrics, traces and LLM calls, then switch on plain-language search, anomaly detection, alert grouping and step-by-step agent tracing.</p></li>
+          <li><span>04</span><h3>Monitor</h3><p>Review incidents, answer quality and AI spend with the team, and tune alerts.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section surface" id="results">
+      <div class="wrap">
+        <div class="product-intro">
+          <p class="eyebrow">Results</p>
+          <h2>Targets Set Against an Assumed Baseline</h2>
+          <p class="lead">The before figures are an assumed baseline and the after figures are targets. They are not measured results.</p>
+        </div>
+        <div class="case-table-wrap">
+          <table class="case-table">
+            <caption class="sr-only">PRISM AI target results against an assumed baseline</caption>
+            <thead>
+              <tr><th scope="col">Indicator</th><th scope="col" class="num">Before (assumed)</th><th scope="col" class="num">After (target)</th><th scope="col" class="num">Change</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Average time to root cause</th><td class="num" data-label="Before (assumed)">90 minutes</td><td class="num" data-label="After (target)">30 minutes</td><td class="num key" data-label="Change">67% faster</td></tr>
+              <tr><th scope="row">Alerts received per incident</th><td class="num" data-label="Before (assumed)">20</td><td class="num" data-label="After (target)">5</td><td class="num key" data-label="Change">75% fewer</td></tr>
+              <tr><th scope="row">Tools opened per investigation</th><td class="num" data-label="Before (assumed)">4</td><td class="num" data-label="After (target)">1</td><td class="num key" data-label="Change">75% fewer</td></tr>
+              <tr><th scope="row">LLM and agent calls traced</th><td class="num" data-label="Before (assumed)">0%</td><td class="num" data-label="After (target)">95%</td><td class="num key" data-label="Change">+95 points</td></tr>
+              <tr><th scope="row">Monthly LLM spend</th><td class="num" data-label="Before (assumed)">$10,000</td><td class="num" data-label="After (target)">$8,000</td><td class="num key" data-label="Change">20% lower</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap grid value case-story" id="story">
+      <div>
+        <p class="eyebrow">Story from the field</p>
+        <h2>One View for Support, Product and Engineering</h2>
+        <ul class="reality-tags" aria-label="About this story"><li>Representative scenario</li><li>Online retail</li><li>AI support assistant</li></ul>
+      </div>
+      <ol class="story-split">
+        <li><span class="number">Before</span><p>This representative scenario follows an online retailer with an AI support assistant. Each team watched its own dashboard, so a slow checkout meant a long call and no clear owner. Nobody could say what the assistant cost.</p></li>
+        <li><span class="number">With PRISM AI</span><p>PRISM AI was connected to checkout first, then to the assistant, and ran alongside existing tools until the on-call team trusted it. Now an engineer asks why checkout is slow, and PRISM AI links the slowdown to a recent release and suggests a fix. The engineer checks the evidence and decides. Support, product and engineering all work from the same view.</p></li>
+      </ol>
+    </section>
+
+    <section class="section surface case-why" id="why">
+      <div class="wrap grid value">
+        <div><p class="eyebrow">Why work with us</p><h2>One Platform for Systems and AI Features</h2></div>
+        <div>
+          <p>PRISM AI covers traditional systems and AI features in one platform, so teams do not need a separate tool for each. We start from your existing telemetry and your current incident baseline, which means the improvement can be measured. Book a demo to see PRISM AI answer questions like the one above.</p>
+          <a class="button text-link" href="prism.html">Explore PRISM AI<svg class="icon i-arrow" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta dark">
+      <div class="wrap"><div><h2>Bring Your AI Ecosystem Into Focus</h2><p>See how PRISM AI traces, evaluates and governs AI in your environment, or visit the <a href="https://prismai.mooglelabs.com/" target="_blank" rel="noopener">PRISM AI site<span class="sr-only"> (opens in a new tab)</span></a>.</p></div><a class="button primary" href="contact.html?interest=prism">Book a Demo<svg class="icon i-out" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">
+      <div class="foot-main">
+        <div><a class="brand" href="index.html" aria-label="Woosper home"><img src="assets/logos/woosper.webp" width="626" height="136" alt="Woosper"></a><p class="foot-group"><a href="https://www.groupseasia.com/" target="_blank" rel="noopener">A Seasia Group Company<span class="sr-only"> (opens in a new tab)</span><svg class="icon i-out" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></p><p>Global Capability Centers for product engineering, software quality and business operations.</p></div>
+        <nav aria-label="Footer"><a href="frameworks.html">EQIP</a><a href="offerings.html">Offerings</a><a href="engagement-models.html">Engagement Models</a><a href="contact.html">Contact Us</a></nav>
+        <div class="foot-contact"><strong>Get in touch</strong><a href="mailto:info@woosper.com">info@woosper.com</a><a href="tel:+12092010648">+1 209 201 0648</a><a class="social" href="https://www.linkedin.com/company/woosper-infotech/"><span aria-hidden="true">in</span>LinkedIn <svg class="icon i-out" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
+      </div>
+      <div class="legal"><small>© 2026 Woosper. All rights reserved.</small><a href="contact.html#privacy">Privacy Policy</a></div>
+    </div>
+  </footer>
+</body>
+</html>
