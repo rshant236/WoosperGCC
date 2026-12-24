@@ -8,7 +8,7 @@ The site is live at [woosper-gcc.vercel.app](https://woosper-gcc.vercel.app).
 
 ```text
 WoosperGCC/
-├── *.html                        36 standalone pages, listed under Pages below
+├── *.html                        35 standalone pages, listed under Pages below
 ├── css/
 │   ├── variables.css             Theme colors, font declarations and shared measurements
 │   ├── style.css                 Shared components
@@ -16,7 +16,7 @@ WoosperGCC/
 │   ├── techsuite.css             Hero and section links for EQIP, PRISM AI and OpsSuite, and the case study results panel
 │   ├── case-study.css            EQIP and PRISM AI case study pages
 │   ├── opssuite.css              OpsSuite page
-│   ├── compliance.css            Corporate Compliance page
+│   ├── compliance.css            Corporate Compliances page
 │   ├── marketing.css             Build a Marketing Team page, including the MMB Intelligence product section
 │   └── mmb-intelligence.css      MMB Intelligence page
 ├── js/
@@ -47,17 +47,16 @@ The Vercel project woosper-gcc deploys from this repository. Every push to main 
 | [EQIP](frameworks.html) | EQIP, Woosper’s managed QA suite: how it captures, connects and validates business and software knowledge, with its 11 capabilities, use cases, a worked change example, field results and demo inquiry. A case study section links to the EQIP case study |
 | [EQIP Case Study](eqip-case-study.html) | Faster testing and fewer escaped defects on a 50-module real estate SaaS platform: key results, snapshot, the challenge, the four-stage approach, time saved by activity, quality and defect measures, lessons and why work with us |
 | [OpsSuite](opssuite.html) | The six OpsSuite products, PeopleHub, ProjectPulse, Portfolio360, FinCore, AssistHub and AssetTrack, with their features, sample screens, shared platform, a new-joiner example and demo inquiry |
-| [Corporate Compliance](compliance-suite.html) | Compliance handled during company setup: the challenge, the four areas covered (registrations, regulatory requirements, documentation and statutory filings), the plan-to-handover process with client approval, a sample setup checklist, why Woosper, FAQ and inquiry |
+| [Corporate Compliances](compliance-suite.html) | Compliance handled during company setup: the challenge, the four areas covered (registrations, regulatory requirements, documentation and statutory filings), the plan-to-handover process with client approval, a sample setup checklist, why Woosper, FAQ and inquiry |
 | [PRISM AI](prism.html) | MoogleLabs’ AI governance platform: the visibility problem, observe–evaluate–govern platform, nine capabilities, governed agent flow, value, enterprise readiness, a case study section that links to the PRISM AI case study, and demo inquiry |
 | [PRISM AI Case Study](prism-case-study.html) | From alert to root cause in one place, a representative scenario: target figures, about PRISM AI, the challenge, the four-stage approach, target results against an assumed baseline, story from the field and why work with us |
-| [Offerings](offerings.html) | Setup, hiring, engineering, quality, scaling and governance, with a directory linking to every offering page |
 | [MMB Intelligence](mmb-intelligence.html) | Make My Brand Labs' AI-powered brand analysis and how a GCC marketing team can use the recommendations. No longer linked from the menu: the Build a Marketing Team page now presents MMB Intelligence in its product section. |
 | [Engagement Models](engagement-models.html) | Side-by-side comparison and links to each model’s stages, responsibilities and handover or expansion decisions |
 | [Contact Us](contact.html) | Inquiry form, contact details and the [local privacy notice](contact.html#privacy) |
 
 ### Offering pages
 
-Each item in the Offerings menu has its own page. Each page has the same sections as the matching ANSR offering page, apart from ANSR’s Featured Content article listings, which are left out. The copy is original Woosper text. The menu also lists [Corporate Compliance](compliance-suite.html) as the first link under Hire and Grow Your Team. That page has its own layout and is described under [Pages](#pages). The Build a Marketing Team heading links to [Marketing as a Service](marketing-as-a-service.html).
+There is no separate Offerings page: the Offerings menu label opens the menu, the home page has an Offerings section (`index.html#offerings`), and `vercel.json` redirects the old `offerings.html` address there. Each item in the Offerings menu has its own page. Each page has the same sections as the matching ANSR offering page, apart from ANSR’s Featured Content article listings, which are left out. The copy is original Woosper text. The menu also lists [Corporate Compliances](compliance-suite.html) as the first link under Hire and Grow Your Team. That page has its own layout and is described under [Pages](#pages). The Build a Marketing Team heading links to [Marketing as a Service](marketing-as-a-service.html).
 
 - **Category pages** (Workspace, Talent Solutions, Business Operations): hero, areas of expertise cards that link to each service, contact banner. Research & Advisory adds a Benefits section and its areas are not linked.
 - **Workspace services**: hero, a written overview, contact banner.

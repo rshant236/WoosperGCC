@@ -26,7 +26,6 @@ frameworksMenu.innerHTML = `
     </li>
   </ul>`;
 
-// The direct Offerings link also works without JavaScript or a web server.
 offeringsMenu.innerHTML = `
   <ul class="wrap offerings-columns">
     <li class="offerings-feature">
@@ -39,7 +38,7 @@ offeringsMenu.innerHTML = `
       <a href="talent-solutions.html">Hire and Grow Your Team</a>
       <p>Plan the roles you need, recruit for them and help your team develop.</p>
       <ul>
-        <li><a href="compliance-suite.html">Corporate Compliance</a></li>
+        <li><a href="compliance-suite.html">Corporate Compliances</a></li>
         <li><a href="talent-intelligence.html">Talent Benchmarking</a></li>
         <li><a href="total-rewards.html">Compensation &amp; Benefits</a></li>
         <li><a href="employer-branding.html">Talent Attraction</a></li>
@@ -199,26 +198,6 @@ document.addEventListener('click', event => {
 header.addEventListener('focusout', event => {
   if (event.relatedTarget && !header.contains(event.relatedTarget)) setMenu(false);
 });
-
-// Expand service destinations on first load, same-page links and history navigation.
-const directory = document.querySelector('.service-directory');
-if (directory) {
-  function revealService() {
-    const target = document.getElementById(location.hash.slice(1));
-    if (!directory.contains(target)) return;
-    const group = target.closest('details');
-    if (!group) return;
-    group.open = true;
-    const destination = target === group ? group.querySelector('summary') : target;
-    destination.focus({ preventScroll: true });
-    destination.scrollIntoView({ block: 'start' });
-  }
-  revealService();
-  addEventListener('hashchange', revealService);
-  offeringsMenu.addEventListener('click', event => {
-    if (event.target.closest('a')?.hash === location.hash) revealService();
-  });
-}
 
 const hero = document.querySelector('.hero');
 if (hero) {

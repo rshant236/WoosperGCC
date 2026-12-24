@@ -1,5 +1,7 @@
 {
   "redirects": [
-    { "source": "/boot.html", "destination": "/booot.html", "permanent": true }
+    { "source": "/boot.html", "destination": "/booot.html", "permanent": true },
+    { "source": "/offerings.html", "destination": "/#offerings", "permanent": true },
+    { "source": "/offerings", "destination": "/#offerings", "permanent": true }
   ]
 }

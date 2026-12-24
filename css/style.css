@@ -80,7 +80,7 @@ p + p { margin-top: 16px; }
 #navigation > a:not(.button), .nav-disclosure-link { color: var(--ink); position: relative; padding: 12px 0; font-weight: 550; font-size: .975rem; letter-spacing: -.02em; }
 #navigation > a:not(.button)::after, .nav-disclosure-link::after { content: ""; height: 2px; position: absolute; inset: auto 0 7px; background: var(--coral); transform: scaleX(0); transform-origin: left; transition: transform var(--ease); }
 #navigation > a:is(:hover, [aria-current])::after, .nav-disclosure-link:is(:hover, [aria-current])::after,
-.nav-disclosure:has(.nav-disclosure-toggle[aria-expanded="true"], #engagement-menu [aria-current], #frameworks-menu [aria-current]) .nav-disclosure-link::after { transform: scaleX(1); }
+.nav-disclosure:has(.nav-disclosure-toggle[aria-expanded="true"], #engagement-menu [aria-current], #frameworks-menu [aria-current], #offerings-menu [aria-current]) .nav-disclosure-link::after { transform: scaleX(1); }
 #navigation .button { min-height: 46px; margin-top: 12px; }
 .menu-toggle { width: 48px; min-height: 48px; flex-direction: column; gap: 5px; padding: 0; margin-right: -10px; }
 .menu-toggle span { width: 24px; height: 2px; background: var(--ink); transition: transform var(--ease); }
